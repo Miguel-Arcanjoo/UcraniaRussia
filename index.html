@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guerra da Ucrânia e Rússia | Documentário Interativo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+
+    <!-- Progress Bar -->
+    <div id="progress-bar"></div>
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="logo">GEO<span>DOCS</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">Início</a></li>
+            <li><a href="#apresentacao">Introdução</a></li>
+            <li><a href="#historia">História</a></li>
+            <li><a href="#envolvidos">Envolvidos</a></li>
+            <li><a href="#consequencias">Impactos</a></li>
+            <li><a href="#direitos-humanos">Direitos</a></li>
+            <li><a href="#debate">Debate</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="hero">
+        <div class="hero-overlay"></div>
+        <div id="particles"></div>
+        <div class="hero-content">
+            <h1 class="reveal-text">GUERRA DA UCRÂNIA E RÚSSIA</h1>
+            <p class="subtitle reveal-up">O maior conflito europeu do século XXI e seus impactos na humanidade.</p>
+            <a href="#timeline-section" class="btn btn-primary reveal-up">Começar apresentação <i class="fas fa-play"></i></a>
+        </div>
+    </header>
+
+    <!-- Curiosidades Bar -->
+    <section id="curiosidades" class="marquee-section">
+        <div class="marquee">
+            <span>🚨 Você sabia? Maior fluxo de refugiados na Europa desde a Segunda Guerra Mundial. • 🚨 O uso de drones transformou as táticas militares modernas. • 🚨 A internet via satélite (Starlink) foi crucial para a comunicação ucraniana. • 🚨 Ataques cibernéticos antecederam a invasão física. • 🚨 A guerra da informação e Fake News são armas ativas no conflito. </span>
+        </div>
+    </section>
+
+    <!-- Linha do Tempo -->
+    <section id="timeline-section" class="dark-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Linha do Tempo Histórica</h2>
+                <p>Os eventos que culminaram no cenário atual</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>1991</h3>
+                        <p>Independência da Ucrânia após o colapso da União Soviética, buscando aproximação com o Ocidente.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>2014</h3>
+                        <p>Rússia anexa a Crimeia e separatistas pró-Rússia iniciam conflitos na região de Donbas.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>2022</h3>
+                        <p>Em 24 de fevereiro, a Rússia inicia uma invasão em grande escala ao território ucraniano.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>2023</h3>
+                        <p>Guerra de trincheiras, contraofensivas limitadas e intenso uso de artilharia pesada.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>2024</h3>
+                        <p>Conflito marcado pelo uso massivo de drones, ataques infraestruturais e longo impasse diplomático.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 1: Apresentação -->
+    <section id="apresentacao" class="light-section">
+        <div class="container grid-2">
+            <div class="text-content reveal-left">
+                <h2>O que é o conflito?</h2>
+                <h3 class="accent">A maior crise de segurança da Europa</h3>
+                <p>A Guerra da Ucrânia é um conflito armado em andamento que começou em grande escala em 24 de fevereiro de 2022, quando a Rússia invadiu o território ucraniano. Este evento, no entanto, é a escalada de tensões que se arrastam desde 2014.</p>
+                <p>Ocorrida no Leste Europeu, a guerra ganhou atenção mundial imediata não apenas pela escala de destruição, mas pelo risco real de um conflito nuclear, pelo envolvimento indireto de potências ocidentais (OTAN) e pelos drásticos impactos na economia global.</p>
+                <div class="info-cards">
+                    <div class="info-card">
+                        <i class="fas fa-calendar-alt"></i>
+                        <h4>Início</h4>
+                        <p>Fev 2022</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Local</h4>
+                        <p>Leste Europeu</p>
+                    </div>
+                </div>
+            </div>
+            <div class="image-content reveal-right">
+                <div class="img-hover-zoom">
+                    <img src="predio destruido.jfif" alt="Prédio Destruído" class="rounded-img" style="width: 100%;">
+                </div>
+                <blockquote style="margin-top: 15px; font-style: italic; border-left: 4px solid var(--accent); padding-left: 15px; color: #ccc;">
+                    "As cidades estão simplesmente arruinadas", disse o presidente ucraniano Volodymyr Zelenskyy após visitar Bucha.
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 2: Contexto Histórico e Causas -->
+    <section id="historia" class="dark-section parallax-bg">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Contexto e Causas</h2>
+                <p>As raízes profundas de uma guerra moderna</p>
+            </div>
+            <div class="cards-grid-3">
+                <div class="card reveal-up">
+                    <div class="card-icon"><i class="fas fa-landmark"></i></div>
+                    <h3>Causas Políticas</h3>
+                    <p>Após o fim da URSS, a Ucrânia buscou laços com a UE e a OTAN. A Rússia vê essa expansão para o leste como uma ameaça existencial à sua segurança e zona de influência.</p>
+                </div>
+                <div class="card reveal-up delay-1">
+                    <div class="card-icon"><i class="fas fa-crosshairs"></i></div>
+                    <h3>Causas Militares</h3>
+                    <p>O controle sobre a Crimeia (anexada em 2014) garante à Rússia acesso estratégico ao Mar Negro. A região de Donbas possui um forte contingente separatista armado.</p>
+                </div>
+                <div class="card reveal-up delay-2">
+                    <div class="card-icon"><i class="fas fa-industry"></i></div>
+                    <h3>Causas Econômicas</h3>
+                    <p>A Ucrânia é o "celeiro da Europa" e rota crucial de gasodutos russos. Controlar essas terras significa poder sobre commodities vitais para a Europa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 3: Envolvidos -->
+    <section id="envolvidos" class="light-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Principais Envolvidos</h2>
+                <p>Os atores no tabuleiro geopolítico</p>
+            </div>
+            <div class="actor-cards">
+                <!-- Ucrânia -->
+                <div class="actor-card reveal">
+                    <div class="flag ukraine"></div>
+                    <h3>Ucrânia</h3>
+                    <p>Defende sua soberania e integridade territorial, recebendo apoio militar e financeiro ocidental.</p>
+                </div>
+                <!-- Rússia -->
+                <div class="actor-card reveal delay-1">
+                    <div class="flag russia"></div>
+                    <h3>Rússia</h3>
+                    <p>Alegou necessidade de "desnazificar" e desmilitarizar a Ucrânia para proteger sua fronteira.</p>
+                </div>
+                <!-- OTAN -->
+                <div class="actor-card reveal delay-2">
+                    <div class="flag nato"><i class="fas fa-compass"></i></div>
+                    <h3>OTAN & EUA</h3>
+                    <p>Fornecem inteligência, treinamento, armamento pesado e aplicam sanções à Rússia, sem envio de tropas.</p>
+                </div>
+                <!-- UE -->
+                <div class="actor-card reveal delay-3">
+                    <div class="flag eu"><i class="fas fa-star"></i></div>
+                    <h3>União Europeia</h3>
+                    <p>Aplicou sanções severas, acolheu milhões de refugiados e financiou ajuda militar massiva.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 4: Consequências e Estatísticas -->
+    <section id="consequencias" class="dark-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Consequências para a População</h2>
+                <p>O alto custo humano e estrutural</p>
+            </div>
+            
+            <div class="stats-container">
+                <div class="stat-box reveal-up">
+                    <i class="fas fa-users-slash"></i>
+                    <div class="counter" data-target="8000000">0</div>
+                    <p>Refugiados na Europa</p>
+                </div>
+                <div class="stat-box reveal-up delay-1">
+                    <i class="fas fa-city"></i>
+                    <div class="counter" data-target="150">0</div>
+                    <p>Bilhões (USD) em danos</p>
+                </div>
+                <div class="stat-box reveal-up delay-2">
+                    <i class="fas fa-hospital-user"></i>
+                    <div class="counter" data-target="500000">0</div>
+                    <p>Baixas Militares Estimadas</p>
+                </div>
+            </div>
+
+            <div class="grid-2 mt-4">
+                <div class="reveal-left">
+                    <img src="C:/Users/miguel/.gemini/antigravity-ide/brain/30bd4f14-76e1-4cac-b52b-64eec05fc394/refugees_art_1783460096851.png" alt="Destruição de cidades" class="rounded-img" onerror="this.src='https://images.unsplash.com/photo-1647413697960-96695cecb2cc?auto=format&fit=crop&q=80&w=800'">
+                </div>
+                <div class="text-content reveal-right">
+                    <h3>Impactos Devastadores</h3>
+                    <ul class="impact-list">
+                        <li><i class="fas fa-exclamation-triangle"></i> <strong>Crise Humanitária:</strong> Deslocamento interno de milhões, separação familiar e traumas psicológicos severos.</li>
+                        <li><i class="fas fa-exclamation-triangle"></i> <strong>Destruição de Cidades:</strong> Cidades como Mariupol e Bakhmut foram praticamente varridas do mapa.</li>
+                        <li><i class="fas fa-exclamation-triangle"></i> <strong>Crise Econômica:</strong> Inflação global, crise energética na Europa e ameaça à segurança alimentar mundial (grãos).</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 5: Direitos Humanos -->
+    <section id="direitos-humanos" class="light-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Violações de Direitos Humanos</h2>
+                <p>O desrespeito às Convenções de Genebra</p>
+            </div>
+            <div class="cards-grid-3">
+                <div class="card error-card reveal-up">
+                    <div class="card-icon"><i class="fas fa-hospital"></i></div>
+                    <h3>Ataques a Hospitais e Escolas</h3>
+                    <p>A infraestrutura civil foi alvo constante, deixando a população sem acesso à saúde e educação básica.</p>
+                </div>
+                <div class="card error-card reveal-up delay-1">
+                    <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Proteção aos Civis</h3>
+                    <p>Falhas em corredores humanitários, massacres (como em Bucha) e ataques indiscriminados contra áreas residenciais.</p>
+                </div>
+                <div class="card error-card reveal-up delay-2">
+                    <div class="card-icon"><i class="fas fa-hands-bound"></i></div>
+                    <h3>Liberdade e Vida</h3>
+                    <p>Violação do direito fundamental à vida, tortura de prisioneiros e deportações forçadas de crianças.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 6: Organismos Internacionais -->
+    <section id="onu" class="dark-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Atuação dos Organismos Internacionais</h2>
+                <p>Esforços globais para mitigar a crise</p>
+            </div>
+            <div class="orgs-grid">
+                <div class="org-card reveal">
+                    <h4><i class="fas fa-globe-americas"></i> ONU</h4>
+                    <p>Tentativas diplomáticas no Conselho de Segurança, frequentemente vetadas pela Rússia.</p>
+                </div>
+                <div class="org-card reveal">
+                    <h4><i class="fas fa-balance-scale"></i> TPI</h4>
+                    <p>O Tribunal Penal Internacional emitiu mandados de prisão por crimes de guerra.</p>
+                </div>
+                <div class="org-card reveal">
+                    <h4><i class="fas fa-plus-square"></i> Cruz Vermelha</h4>
+                    <p>Atuação na linha de frente para evacuação de civis e ajuda médica.</p>
+                </div>
+                <div class="org-card reveal">
+                    <h4><i class="fas fa-child"></i> UNICEF & ACNUR</h4>
+                    <p>Proteção de crianças refugiadas e estruturação de campos de acolhimento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 7: Atualidade -->
+    <section id="atualidade" class="light-section">
+        <div class="container grid-2">
+            <div class="text-content reveal-left">
+                <h2>Relações com a Atualidade</h2>
+                <h3 class="accent">O Efeito Borboleta Global</h3>
+                <p>O conflito redesenhou a ordem mundial contemporânea. A guerra cibernética e o uso de drones mostraram o futuro do combate, enquanto a economia sentiu tremores profundos.</p>
+                <ul class="impact-list">
+                    <li><i class="fas fa-gas-pump"></i> Combustíveis e energia dispararam, forçando a Europa a buscar alternativas sustentáveis.</li>
+                    <li><i class="fas fa-wheat"></i> O preço dos alimentos saltou, afetando duramente países em desenvolvimento.</li>
+                    <li><i class="fas fa-mobile-alt"></i> Redes sociais tornaram-se o segundo front, com uma intensa guerra de narrativas e Fake News.</li>
+                </ul>
+            </div>
+            <div class="image-content reveal-right img-hover-zoom">
+                <img src="crise.png" alt="Crise e Mercado">
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria -->
+    <section id="galeria" class="dark-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Galeria do Conflito</h2>
+                <p>Imagens que marcam a história</p>
+            </div>
+            <div class="gallery-grid">
+                <img src="1mesguerra.jpg" class="gallery-img reveal" alt="Vista de satélite" data-caption="1 mês da Guerra na Ucrânia: imagens de satélite mostram Mariupol e Volnovakha antes e depois de ataques">
+                <img src="predio destruido.jfif" class="gallery-img reveal delay-1" alt="Prédio destruído" data-caption="Destruição de edifícios residenciais em áreas urbanas">
+                <img src="consequenciaPopulacao.jpg" class="gallery-img reveal delay-2" alt="Consequências para a População" data-caption="O impacto devastador do conflito na vida dos civis">
+                <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&q=80&w=600" class="gallery-img reveal delay-3" alt="Impacto Econômico" data-caption="Impactos econômicos no mercado global">
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Lightbox da Galeria -->
+    <div id="lightbox" class="lightbox hide">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div id="caption"></div>
+    </div>
+
+    <!-- Seção 8: Lições -->
+    <section id="licoes" class="light-section">
+        <div class="container text-center">
+            <div class="section-header reveal">
+                <h2>Lições que esse conflito ensina</h2>
+            </div>
+            <p class="lead-text reveal-up">A guerra reafirma a fragilidade da paz e a necessidade vital de proteger a <strong>Democracia</strong> e os <strong>Direitos Humanos</strong>. O diálogo e a diplomacia nunca foram tão essenciais para evitar catástrofes globais e garantir a sobrevivência e respeito de todos os povos.</p>
+        </div>
+    </section>
+
+    <!-- Reflexão Final -->
+    <section id="reflexao" class="highlight-section">
+        <div class="container">
+            <div class="reflection-box reveal">
+                <h2>Reflexão Final</h2>
+                <blockquote>
+                    "De que forma o conhecimento desse conflito pode contribuir para a construção de uma sociedade mais justa, democrática e comprometida com os direitos humanos?"
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Debate -->
+    <section id="debate" class="dark-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Debate Final</h2>
+                <p>Momento de discussão e reflexão em sala</p>
+            </div>
+
+            <div class="main-question reveal-up">
+                <h3>Pergunta Principal:</h3>
+                <p>"É possível alcançar uma paz duradoura entre Rússia e Ucrânia sem comprometer a soberania dos países e os direitos humanos?"</p>
+            </div>
+
+            <div class="debate-cards">
+                <div class="debate-card reveal" onclick="this.classList.toggle('flipped')">
+                    <div class="debate-card-inner">
+                        <div class="front">Como evitar novas guerras? <i class="fas fa-sync-alt mt-2"></i></div>
+                        <div class="back">Através do fortalecimento de instituições internacionais, diplomacia proativa e interdependência econômica pacífica.</div>
+                    </div>
+                </div>
+                <div class="debate-card reveal" onclick="this.classList.toggle('flipped')">
+                    <div class="debate-card-inner">
+                        <div class="front">As sanções funcionam? <i class="fas fa-sync-alt mt-2"></i></div>
+                        <div class="back">Elas enfraquecem economias a longo prazo, mas raramente param operações militares imediatas de nações autocráticas.</div>
+                    </div>
+                </div>
+                <div class="debate-card reveal" onclick="this.classList.toggle('flipped')">
+                    <div class="debate-card-inner">
+                        <div class="front">Como combater fake news? <i class="fas fa-sync-alt mt-2"></i></div>
+                        <div class="back">Educação midiática, verificação independente de fatos e transparência governamental.</div>
+                    </div>
+                </div>
+                <div class="debate-card reveal" onclick="this.classList.toggle('flipped')">
+                    <div class="debate-card-inner">
+                        <div class="front">O cidadão comum pode ajudar? <i class="fas fa-sync-alt mt-2"></i></div>
+                        <div class="back">Doações para ONGs, combate à desinformação online e acolhimento a refugiados.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divisão da Apresentação -->
+    <section id="equipe" class="light-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Divisão da Apresentação</h2>
+                <p>Nossa equipe de 7 integrantes</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card reveal-up">
+                    <div class="avatar"><i class="fas fa-user"></i></div>
+                    <h4>Pessoa 1</h4>
+                    <p>Introdução + História</p>
+                </div>
+                <div class="team-card reveal-up delay-1">
+                    <div class="avatar"><i class="fas fa-user"></i></div>
+                    <h4>Pessoa 2</h4>
+                    <p>Causas</p>
+                </div>
+                <div class="team-card reveal-up delay-2">
+                    <div class="avatar"><i class="fas fa-user"></i></div>
+                    <h4>Pessoa 3</h4>
+                    <p>Envolvidos</p>
+                </div>
+                <div class="team-card reveal-up delay-3">
+                    <div class="avatar"><i class="fas fa-user"></i></div>
+                    <h4>Pessoa 4</h4>
+                    <p>Consequências</p>
+                </div>
+                <div class="team-card reveal-up delay-4">
+                    <div class="avatar"><i class="fas fa-user"></i></div>
+                    <h4>Pessoa 5</h4>
+                    <p>Direitos Humanos</p>
+                </div>
+                <div class="team-card reveal-up delay-5">
+                    <div class="avatar"><i class="fas fa-user"></i></div>
+                    <h4>Pessoa 6</h4>
+                    <p>ONU + Atualidade</p>
+                </div>
+                <div class="team-card reveal-up delay-6">
+                    <div class="avatar"><i class="fas fa-user"></i></div>
+                    <h4>Pessoa 7</h4>
+                    <p>Reflexão + Debate Final</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz -->
+    <section id="quiz-section" class="dark-section parallax-bg-2">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Quiz Interativo</h2>
+                <p>Teste seus conhecimentos sobre o conflito</p>
+            </div>
+            <div class="quiz-container reveal-up" id="quiz-container">
+                <div id="quiz-header">
+                    <h3 id="question-text">Pergunta 1 de 10</h3>
+                </div>
+                <div class="options-grid" id="options-grid">
+                    <!-- Botões gerados via JS -->
+                </div>
+                <div class="quiz-footer">
+                    <p>Pontuação: <span id="score">0</span></p>
+                    <button id="next-btn" class="btn btn-primary hide">Próxima <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+            <div id="quiz-result" class="quiz-result hide">
+                <h3>Resultado Final</h3>
+                <p>Você acertou <span id="final-score">0</span> de 10 perguntas!</p>
+                <button id="restart-quiz" class="btn btn-secondary">Tentar Novamente</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fontes -->
+    <section id="fontes" class="light-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Fontes de Pesquisa</h2>
+            </div>
+            <div class="sources-links">
+                <a href="https://www.un.org" target="_blank" class="reveal-up"><i class="fas fa-link"></i> ONU</a>
+                <a href="https://www.unicef.org" target="_blank" class="reveal-up"><i class="fas fa-link"></i> UNICEF</a>
+                <a href="https://www.acnur.org" target="_blank" class="reveal-up"><i class="fas fa-link"></i> ACNUR</a>
+                <a href="https://www.icrc.org" target="_blank" class="reveal-up"><i class="fas fa-link"></i> Cruz Vermelha</a>
+                <a href="https://www.bbc.com" target="_blank" class="reveal-up"><i class="fas fa-link"></i> BBC</a>
+                <a href="https://edition.cnn.com" target="_blank" class="reveal-up"><i class="fas fa-link"></i> CNN</a>
+                <a href="https://www.amnesty.org" target="_blank" class="reveal-up"><i class="fas fa-link"></i> Amnesty Int.</a>
+                <a href="https://www.hrw.org" target="_blank" class="reveal-up"><i class="fas fa-link"></i> Human Rights Watch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Botão Voltar ao Topo -->
+    <button id="back-to-top" title="Voltar ao topo"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h3>Trabalho Escolar</h3>
+                <p>Tema: Guerra da Ucrânia e Rússia, Direitos Humanos e Impactos Mundiais.</p>
+                <p>&copy; 2026. Desenvolvido com HTML5, CSS3 e JS Puro.</p>
+            </div>
+            <div class="footer-techs">
+                <i class="fab fa-html5" title="HTML5"></i>
+                <i class="fab fa-css3-alt" title="CSS3"></i>
+                <i class="fab fa-js" title="JavaScript"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
